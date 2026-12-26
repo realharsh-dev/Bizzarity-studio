@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Article — Bizzarity Journal</title>
+  <meta name="description" content="Practical thinking on web strategy, design, development and growth from Bizzarity.">
+  <meta name="theme-color" content="#080A0D">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Bizzarity Journal">
+  <meta property="og:description" content="Practical thinking on web strategy, design, development and growth.">
+  <meta property="og:type" content="article">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body id="top" class="page-article">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 20 20"><path d="M3.5 10h13M11.2 4.8 16.5 10l-5.3 5.2"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 20 20"><path d="M5.2 14.8 14.8 5.2M6.6 5.2h8.2v8.2"/></symbol>
+    <symbol id="i-asterisk" viewBox="0 0 24 24"><path d="M12 2.5v19M2.5 12h19M5.3 5.3l13.4 13.4M18.7 5.3 5.3 18.7"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 20 20"><rect x="7" y="7" width="9" height="9" rx="2"/><path d="M13 7V5.5A1.5 1.5 0 0 0 11.5 4h-6A1.5 1.5 0 0 0 4 5.5v6A1.5 1.5 0 0 0 5.5 13H7"/></symbol>
+    <symbol id="i-check" viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9"/></symbol>
+  </svg>
+
+  <div class="reading-progress" aria-hidden="true"><span data-reading-progress></span></div>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Bizzarity — home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3.2v17.6M3.2 12h17.6M5.8 5.8l12.4 12.4M18.2 5.8 5.8 18.2"/></svg>
+        </span>
+        <span class="brand-name">Bizzarity</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="index.html#services">Services</a>
+        <a href="index.html#work">Work</a>
+        <a href="index.html#process">Process</a>
+        <a href="blog.html" aria-current="page">Journal</a>
+        <a href="index.html#about">Studio</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-lime btn-sm header-cta" href="index.html#contact">Start a project <svg class="icon icon--arrow"><use href="#i-arrow"/></svg></a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" data-mobile-menu aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile">
+      <a href="index.html#services"><span class="m-index">01</span> Services</a>
+      <a href="index.html#work"><span class="m-index">02</span> Work</a>
+      <a href="index.html#process"><span class="m-index">03</span> Process</a>
+      <a href="blog.html"><span class="m-index">04</span> Journal</a>
+      <a href="index.html#about"><span class="m-index">05</span> Studio</a>
+    </nav>
+    <div class="mobile-menu-foot">
+      <a href="mailto:hello@bizzarity.studio">hello@bizzarity.studio</a>
+      <a class="btn btn-lime" href="index.html#contact">Start a project <svg class="icon icon--arrow"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+
+  <main id="main">
+    <article class="article" data-article>
+      <header class="article-hero">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html">Home</a><span aria-hidden="true">/</span>
+            <a href="blog.html">Journal</a><span aria-hidden="true">/</span>
+            <span data-article-category>Article</span>
+          </nav>
+          <div class="article-hero-grid">
+            <div class="article-hero-copy">
+              <div data-article-meta></div>
+              <h1 class="article-title" data-article-title>Loading article…</h1>
+              <p class="article-dek" data-article-dek></p>
+            </div>
+            <div class="article-author-card" data-article-author></div>
+          </div>
+        </div>
+      </header>
+
+      <div class="container article-cover-wrap">
+        <figure class="article-cover">
+          <img data-article-cover src="" alt="" width="1600" height="1000">
+        </figure>
+      </div>
+
+      <div class="container article-layout">
+        <aside class="article-aside">
+          <div class="aside-sticky">
+            <nav class="toc" aria-label="On this page">
+              <p class="toc-title">On this page</p>
+              <ol data-toc></ol>
+            </nav>
+            <div class="share-box">
+              <p class="toc-title">Share this article</p>
+              <div class="share-buttons">
+                <button type="button" data-share="copy"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg> Copy link</button>
+                <a href="#" target="_blank" rel="noopener" data-share="linkedin">LinkedIn</a>
+                <a href="#" target="_blank" rel="noopener" data-share="x">X</a>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <div class="article-main">
+          <div class="article-body" data-article-body></div>
+          <div class="article-end" data-article-end></div>
+        </div>
+      </div>
+
+      <section class="section related-posts" aria-labelledby="related-title">
+        <div class="container">
+          <div class="split-head">
+            <div>
+              <p class="kicker" style="margin-bottom:18px"><span class="kicker-index">Keep reading</span></p>
+              <h2 class="display" id="related-title">More from <em>the journal.</em></h2>
+            </div>
+            <a class="btn btn-outline-dark" href="blog.html">All articles <svg class="icon icon--arrow"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="post-grid post-grid--3" data-related-posts></div>
+
+          <div class="related-cta">
+            <div class="newsletter-panel reveal">
+              <div class="newsletter-copy">
+                <p class="kicker"><span class="kicker-index">The Studio Letter</span></p>
+                <h2>One good idea. <em>Once a month.</em></h2>
+                <p>Join 1,200+ founders and marketing leads getting one practical essay on building better websites. No spam, no fluff, unsubscribe anytime.</p>
+              </div>
+              <form class="newsletter-form" data-newsletter-form novalidate>
+                <div class="news-input">
+                  <input id="news-email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required aria-label="Email address">
+                  <button type="submit" aria-label="Subscribe to The Studio Letter"><svg class="icon"><use href="#i-arrow"/></svg></button>
+                </div>
+                <span class="newsletter-status" data-newsletter-status aria-live="polite"></span>
+                <p class="newsletter-small">Sent on the first Tuesday of each month.</p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Bizzarity — home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3.2v17.6M3.2 12h17.6M5.8 5.8l12.4 12.4M18.2 5.8 5.8 18.2"/></svg>
+            </span>
+            <span class="brand-name">Bizzarity</span>
+          </a>
+          <p>A senior web studio designing and building websites, products and brands that mean business.</p>
+          <form class="footer-news" data-newsletter-form novalidate>
+            <label for="footer-email">The Studio Letter — one useful email a month</label>
+            <div class="news-input">
+              <input id="footer-email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required aria-label="Email address">
+              <button type="submit" aria-label="Subscribe to The Studio Letter"><svg class="icon"><use href="#i-arrow"/></svg></button>
+            </div>
+            <span class="newsletter-status" data-newsletter-status aria-live="polite"></span>
+          </form>
+        </div>
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <a href="index.html#services">Services</a>
+          <a href="index.html#work">Selected work</a>
+          <a href="index.html#process">Our process</a>
+          <a href="blog.html">The journal</a>
+          <a href="index.html#about">About the studio</a>
+        </div>
+        <div class="footer-col">
+          <h3>Services</h3>
+          <a href="index.html#services">Web design &amp; development</a>
+          <a href="index.html#services">Web apps &amp; portals</a>
+          <a href="index.html#services">Brand &amp; interface design</a>
+          <a href="index.html#services">SEO &amp; performance</a>
+          <a href="index.html#services">Care &amp; growth plans</a>
+        </div>
+        <div class="footer-col">
+          <h3>Say hello</h3>
+          <a href="mailto:hello@bizzarity.studio">hello@bizzarity.studio</a>
+          <p>Remote-first<br>Working worldwide</p>
+          <div class="footer-socials">
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://dribbble.com" target="_blank" rel="noopener">Dribbble</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Bizzarity Studio. All rights reserved.</span>
+        <span>Made with care, coffee &amp; clean code.</span>
+        <a class="to-top" href="#top">Back to top <svg class="icon"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/article.js" defer></script>
+</body>
+</html>

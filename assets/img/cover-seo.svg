@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="t4">
+  <title id="t4">A lime magnifying glass revealing rising bars on a deep green dot grid</title>
+  <defs>
+    <radialGradient id="bg" cx="42%" cy="44%" r="75%">
+      <stop offset="0" stop-color="#123A2D"/>
+      <stop offset="0.55" stop-color="#081A14"/>
+      <stop offset="1" stop-color="#050D0A"/>
+    </radialGradient>
+    <pattern id="dots" width="46" height="46" patternUnits="userSpaceOnUse">
+      <circle cx="23" cy="23" r="2.6" fill="#D9F7A0" fill-opacity="0.2"/>
+    </pattern>
+    <clipPath id="lens"><circle cx="675" cy="440" r="232"/></clipPath>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="26" stdDeviation="26" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0.06"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#dots)"/>
+  <!-- faint big circles -->
+  <circle cx="675" cy="440" r="380" fill="none" stroke="#C9F24D" stroke-opacity="0.12" stroke-width="2" stroke-dasharray="6 16"/>
+  <circle cx="675" cy="440" r="500" fill="none" stroke="#C9F24D" stroke-opacity="0.07" stroke-width="2"/>
+  <!-- lens fill + chart -->
+  <circle cx="675" cy="440" r="232" fill="#0E2E24"/>
+  <g clip-path="url(#lens)">
+    <rect x="430" y="290" width="500" height="300" fill="url(#dots)" opacity="0.9"/>
+    <rect x="500" y="560" width="58" height="100" rx="10" fill="#5A7CFF"/>
+    <rect x="588" y="490" width="58" height="170" rx="10" fill="#F3EFE4"/>
+    <rect x="676" y="420" width="58" height="240" rx="10" fill="#C9F24D"/>
+    <rect x="764" y="352" width="58" height="308" rx="10" fill="#FF7A59"/>
+    <path d="M500 520 L622 440 L700 470 L824 330" fill="none" stroke="#F3EFE4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M782 326 L828 326 L818 372" fill="none" stroke="#F3EFE4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <circle cx="675" cy="440" r="232" fill="none" stroke="#C9F24D" stroke-width="30"/>
+  <circle cx="675" cy="440" r="258" fill="none" stroke="#C9F24D" stroke-opacity="0.25" stroke-width="2"/>
+  <!-- handle -->
+  <g transform="rotate(45 846 612)">
+    <rect x="836" y="600" width="330" height="46" rx="23" fill="#C9F24D" filter="url(#shadow)"/>
+    <rect x="860" y="610" width="44" height="26" rx="13" fill="#0B1D16"/>
+  </g>
+  <!-- search cards -->
+  <g filter="url(#shadow)">
+    <rect x="1108" y="228" width="390" height="138" rx="28" fill="#C9F24D"/>
+    <circle cx="1166" cy="276" r="17" fill="#081A14"/>
+    <path d="M1159 276l5 6 10-12" fill="none" stroke="#C9F24D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="1198" y="262" width="196" height="15" rx="7.5" fill="#081A14"/>
+    <rect x="1198" y="288" width="140" height="12" rx="6" fill="#081A14" fill-opacity="0.45"/>
+    <rect x="1148" y="322" width="294" height="11" rx="5.5" fill="#081A14" fill-opacity="0.25"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="1160" y="438" width="350" height="118" rx="26" fill="#0B1F18" stroke="#F3EFE4" stroke-opacity="0.22" stroke-width="2"/>
+    <circle cx="1210" cy="482" r="14" fill="none" stroke="#F3EFE4" stroke-opacity="0.7" stroke-width="4"/>
+    <rect x="1240" y="472" width="170" height="13" rx="6.5" fill="#F3EFE4" fill-opacity="0.8"/>
+    <rect x="1240" y="495" width="110" height="10" rx="5" fill="#F3EFE4" fill-opacity="0.35"/>
+    <rect x="1194" y="520" width="240" height="10" rx="5" fill="#F3EFE4" fill-opacity="0.2"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="1108" y="632" width="390" height="118" rx="26" fill="#0B1F18" stroke="#F3EFE4" stroke-opacity="0.22" stroke-width="2"/>
+    <circle cx="1162" cy="676" r="14" fill="none" stroke="#5A7CFF" stroke-width="4"/>
+    <rect x="1192" y="666" width="188" height="13" rx="6.5" fill="#F3EFE4" fill-opacity="0.8"/>
+    <rect x="1192" y="689" width="128" height="10" rx="5" fill="#F3EFE4" fill-opacity="0.35"/>
+    <rect x="1146" y="714" width="260" height="10" rx="5" fill="#F3EFE4" fill-opacity="0.2"/>
+  </g>
+  <g fill="#C9F24D">
+    <path d="M1356 142l10 26 26 10-26 10-10 26-10-26-26-10 26-10z"/>
+    <path d="M962 808l7 18 18 7-18 7-7 18-7-18-18-7 18-7z" opacity="0.8"/>
+    <circle cx="182" cy="790" r="10"/>
+  </g>
+  <text x="94" y="112" font-family="'Courier New', monospace" font-weight="700" font-size="27" letter-spacing="6" fill="#C9F24D">SEARCH INTENT / REAL ANSWERS</text>
+  <text x="94" y="154" font-family="'Courier New', monospace" font-size="23" letter-spacing="4" fill="#F3EFE4" fill-opacity="0.55">THE BORING PLAYBOOK STILL WINS</text>
+  <rect width="1600" height="1000" filter="url(#grain)" opacity="0.8"/>
+</svg>

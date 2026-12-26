@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="t2">
+  <title id="t2">A lime speed gauge and motion streaks across a cobalt field</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2C5BFF"/>
+      <stop offset="0.55" stop-color="#1435D8"/>
+      <stop offset="1" stop-color="#081468"/>
+    </linearGradient>
+    <radialGradient id="flare" cx="68%" cy="46%" r="46%">
+      <stop offset="0" stop-color="#7FA0FF" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#1435D8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="streak" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#C9F24D" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0.06"/></feComponentTransfer>
+    </filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#flare)"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1.5">
+    <path d="M0 140H1600M0 310H1600M0 480H1600M0 650H1600M0 820H1600"/>
+    <path d="M260 0L120 1000M640 0L500 1000M1020 0L880 1000M1400 0L1260 1000"/>
+  </g>
+  <!-- speed streaks -->
+  <g transform="rotate(-18 800 500)">
+    <rect x="-180" y="250" width="1300" height="10" rx="5" fill="url(#streak)" opacity="0.75"/>
+    <rect x="-240" y="330" width="1080" height="4" rx="2" fill="url(#streak)" opacity="0.5"/>
+    <rect x="-120" y="555" width="1520" height="18" rx="9" fill="url(#streak)" opacity="0.65"/>
+    <rect x="-100" y="625" width="900" height="6" rx="3" fill="url(#streak)" opacity="0.45"/>
+    <rect x="-260" y="700" width="1250" height="12" rx="6" fill="url(#streak)" opacity="0.55"/>
+    <rect x="180" y="766" width="1500" height="5" rx="2.5" fill="#C9F24D" opacity="0.75"/>
+    <rect x="60" y="134" width="760" height="7" rx="3.5" fill="#C9F24D" opacity="0.65"/>
+  </g>
+  <!-- gauge -->
+  <circle cx="1085" cy="480" r="318" fill="#061257" opacity="0.45" filter="url(#soft)"/>
+  <circle cx="1085" cy="480" r="300" fill="#0B1E8F" fill-opacity="0.55"/>
+  <circle cx="1085" cy="480" r="300" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="38"/>
+  <path d="M884 726 A300 300 0 1 1 1318 684" fill="none" stroke="#C9F24D" stroke-width="38" stroke-linecap="round"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="5" stroke-linecap="round">
+    <path d="M1085 198V228"/><path d="M1266 264L1248 288"/><path d="M910 271L929 295"/><path d="M841 452H872"/><path d="M1085 762V732"/>
+  </g>
+  <g transform="rotate(32 1085 480)">
+    <rect x="1072" y="300" width="26" height="210" rx="13" fill="#FFFFFF"/>
+    <circle cx="1085" cy="480" r="38" fill="#FFFFFF"/>
+    <circle cx="1085" cy="480" r="16" fill="#1435D8"/>
+  </g>
+  <g transform="translate(955 560)">
+    <rect x="0" y="0" width="280" height="88" rx="44" fill="#FFFFFF"/>
+    <circle cx="46" cy="44" r="22" fill="#C9F24D"/>
+    <path d="M36 44l8 8 14-16" fill="none" stroke="#080A0F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="82" y="59" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="40" letter-spacing="-1" fill="#080A0F">0.8s</text>
+  </g>
+  <g transform="translate(94 102)">
+    <rect width="172" height="54" rx="27" fill="#C9F24D"/>
+    <text x="30" y="35" font-family="'Courier New', monospace" font-weight="700" font-size="23" letter-spacing="3" fill="#080A0F">LCP / FAST</text>
+  </g>
+  <circle cx="250" cy="812" r="30" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+  <circle cx="250" cy="812" r="8" fill="#C9F24D"/>
+  <path d="M140 664h38M159 645v38" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <path d="M1430 158l10 26 26 10-26 10-10 26-10-26-26-10 26-10z" fill="#C9F24D"/>
+  <rect width="1600" height="1000" filter="url(#grain)" opacity="0.8"/>
+</svg>

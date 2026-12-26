@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Journal — Bizzarity</title>
+  <meta name="description" content="Practical ideas on web strategy, design, development, SEO and running a studio — from the team at Bizzarity.">
+  <meta name="theme-color" content="#080A0D">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="The Bizzarity Journal — Useful ideas for better websites">
+  <meta property="og:description" content="Practical thinking on strategy, design, development and growth, written by the people doing the work.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body id="top" class="page-blog">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 20 20"><path d="M3.5 10h13M11.2 4.8 16.5 10l-5.3 5.2"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 20 20"><path d="M5.2 14.8 14.8 5.2M6.6 5.2h8.2v8.2"/></symbol>
+    <symbol id="i-asterisk" viewBox="0 0 24 24"><path d="M12 2.5v19M2.5 12h19M5.3 5.3l13.4 13.4M18.7 5.3 5.3 18.7"/></symbol>
+    <symbol id="i-search" viewBox="0 0 20 20"><circle cx="8.8" cy="8.8" r="5.3"/><path d="m12.8 12.8 4 4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9"/></symbol>
+  </svg>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Bizzarity — home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3.2v17.6M3.2 12h17.6M5.8 5.8l12.4 12.4M18.2 5.8 5.8 18.2"/></svg>
+        </span>
+        <span class="brand-name">Bizzarity</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="index.html#services">Services</a>
+        <a href="index.html#work">Work</a>
+        <a href="index.html#process">Process</a>
+        <a href="blog.html" aria-current="page">Journal</a>
+        <a href="index.html#about">Studio</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-lime btn-sm header-cta" href="index.html#contact">Start a project <svg class="icon icon--arrow"><use href="#i-arrow"/></svg></a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" data-mobile-menu aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile">
+      <a href="index.html#services"><span class="m-index">01</span> Services</a>
+      <a href="index.html#work"><span class="m-index">02</span> Work</a>
+      <a href="index.html#process"><span class="m-index">03</span> Process</a>
+      <a href="blog.html"><span class="m-index">04</span> Journal</a>
+      <a href="index.html#about"><span class="m-index">05</span> Studio</a>
+    </nav>
+    <div class="mobile-menu-foot">
+      <a href="mailto:hello@bizzarity.studio">hello@bizzarity.studio</a>
+      <a class="btn btn-lime" href="index.html#contact">Start a project <svg class="icon icon--arrow"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="page-hero-orbit" aria-hidden="true"><svg class="icon"><use href="#i-asterisk"/></svg></div>
+      <div class="container page-hero-inner">
+        <p class="kicker kicker--light"><span class="kicker-index">The Journal</span> Notes on the web</p>
+        <h1 class="display display--light page-hero-title">Useful ideas for <em>better websites.</em></h1>
+        <div class="page-hero-foot">
+          <p>Practical thinking on strategy, design, development and growth — written by the people doing the work. No growth hacks, no fluff.</p>
+          <div class="page-hero-chips" aria-label="Topics we write about">
+            <span>Strategy</span><span>Design</span><span>Development</span><span>SEO</span><span>Studio life</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section journal-archive">
+      <div class="container">
+        <div class="featured-wrap" data-featured-post></div>
+
+        <div class="archive-toolbar reveal">
+          <div class="filter-pills" role="group" aria-label="Filter articles by topic" data-filter-group></div>
+          <div class="archive-search">
+            <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+            <label for="post-search" class="sr-only">Search articles</label>
+            <input id="post-search" type="search" placeholder="Search articles…" autocomplete="off" data-search>
+          </div>
+        </div>
+
+        <p class="archive-count" data-result-count aria-live="polite"></p>
+        <div class="post-grid" data-post-grid></div>
+
+        <div class="empty-state" data-empty-state hidden>
+          <h3>No articles found.</h3>
+          <p>Try a different search or clear the filters to see everything.</p>
+          <button class="btn btn-dark btn-sm" type="button" data-clear-filters>Clear filters <svg class="icon icon--arrow"><use href="#i-arrow"/></svg></button>
+        </div>
+
+        <div class="newsletter-panel reveal">
+          <div class="newsletter-copy">
+            <p class="kicker"><span class="kicker-index">The Studio Letter</span></p>
+            <h2>One good idea. <em>Once a month.</em></h2>
+            <p>Join 1,200+ founders and marketing leads getting one practical essay on building better websites. No spam, no fluff, unsubscribe anytime.</p>
+          </div>
+          <form class="newsletter-form" data-newsletter-form novalidate>
+            <div class="news-input">
+              <input id="news-email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required aria-label="Email address">
+              <button type="submit" aria-label="Subscribe to The Studio Letter"><svg class="icon"><use href="#i-arrow"/></svg></button>
+            </div>
+            <span class="newsletter-status" data-newsletter-status aria-live="polite"></span>
+            <p class="newsletter-small">Sent on the first Tuesday of each month.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Bizzarity — home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3.2v17.6M3.2 12h17.6M5.8 5.8l12.4 12.4M18.2 5.8 5.8 18.2"/></svg>
+            </span>
+            <span class="brand-name">Bizzarity</span>
+          </a>
+          <p>A senior web studio designing and building websites, products and brands that mean business.</p>
+          <form class="footer-news" data-newsletter-form novalidate>
+            <label for="footer-email">The Studio Letter — one useful email a month</label>
+            <div class="news-input">
+              <input id="footer-email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required aria-label="Email address">
+              <button type="submit" aria-label="Subscribe to The Studio Letter"><svg class="icon"><use href="#i-arrow"/></svg></button>
+            </div>
+            <span class="newsletter-status" data-newsletter-status aria-live="polite"></span>
+          </form>
+        </div>
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <a href="index.html#services">Services</a>
+          <a href="index.html#work">Selected work</a>
+          <a href="index.html#process">Our process</a>
+          <a href="blog.html">The journal</a>
+          <a href="index.html#about">About the studio</a>
+        </div>
+        <div class="footer-col">
+          <h3>Services</h3>
+          <a href="index.html#services">Web design &amp; development</a>
+          <a href="index.html#services">Web apps &amp; portals</a>
+          <a href="index.html#services">Brand &amp; interface design</a>
+          <a href="index.html#services">SEO &amp; performance</a>
+          <a href="index.html#services">Care &amp; growth plans</a>
+        </div>
+        <div class="footer-col">
+          <h3>Say hello</h3>
+          <a href="mailto:hello@bizzarity.studio">hello@bizzarity.studio</a>
+          <p>Remote-first<br>Working worldwide</p>
+          <div class="footer-socials">
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://dribbble.com" target="_blank" rel="noopener">Dribbble</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Bizzarity Studio. All rights reserved.</span>
+        <span>Made with care, coffee &amp; clean code.</span>
+        <a class="to-top" href="#top">Back to top <svg class="icon"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/blog.js" defer></script>
+</body>
+</html>

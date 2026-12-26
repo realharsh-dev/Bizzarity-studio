@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="t6">
+  <title id="t6">A playful arrangement of design-system building blocks, swatches and type specimens on cream paper</title>
+  <defs>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#0B0D10" stroke-opacity="0.07" stroke-width="1.5"/>
+    </pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="22" stdDeviation="22" flood-color="#3D2E1B" flood-opacity="0.18"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0.05"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1600" height="1000" fill="#EFE7D8"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+  <!-- type card -->
+  <g transform="rotate(-4 390 430)" filter="url(#shadow)">
+    <rect x="110" y="150" width="560" height="590" rx="36" fill="#FBF8F0" stroke="#0B0D10" stroke-width="2"/>
+    <text x="158" y="218" font-family="'Courier New', monospace" font-weight="700" font-size="24" letter-spacing="4" fill="#0B0D10">TYPE SCALE / 01</text>
+    <line x1="158" y1="242" x2="622" y2="242" stroke="#0B0D10" stroke-opacity="0.16" stroke-width="2"/>
+    <text x="150" y="530" font-family="Georgia, 'Times New Roman', serif" font-size="360" letter-spacing="-20" fill="#0B0D10">Aa</text>
+    <text x="158" y="646" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="70" fill="#2F4FE0">Editorial serif</text>
+    <text x="158" y="700" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="34" fill="#0B0D10">Clean grotesk · 16 / 26</text>
+  </g>
+  <!-- component card -->
+  <g transform="rotate(3 1070 470)" filter="url(#shadow)">
+    <rect x="760" y="170" width="700" height="650" rx="40" fill="#0B0D10"/>
+    <text x="810" y="236" font-family="'Courier New', monospace" font-weight="700" font-size="24" letter-spacing="4" fill="#C9F24D">COMPONENTS / 02</text>
+    <!-- buttons -->
+    <rect x="810" y="280" width="270" height="84" rx="42" fill="#C9F24D"/>
+    <text x="848" y="333" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="30" fill="#0B0D10">Primary action</text>
+    <circle cx="1030" cy="322" r="22" fill="#0B0D10"/>
+    <path d="M1022 322h16M1031 314l8 8-8 8" fill="none" stroke="#C9F24D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="1110" y="280" width="200" height="84" rx="42" fill="none" stroke="#F3EFE4" stroke-opacity="0.45" stroke-width="2.5"/>
+    <text x="1150" y="333" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="30" fill="#F3EFE4">Secondary</text>
+    <!-- toggle + input -->
+    <rect x="810" y="420" width="150" height="76" rx="38" fill="#5A7CFF"/>
+    <circle cx="922" cy="458" r="27" fill="#F3EFE4"/>
+    <rect x="1000" y="420" width="370" height="76" rx="20" fill="#171B23" stroke="#F3EFE4" stroke-opacity="0.25" stroke-width="2.5"/>
+    <text x="1030" y="467" font-family="'Courier New', monospace" font-size="25" fill="#F3EFE4" fill-opacity="0.55">you@company.com</text>
+    <!-- swatches -->
+    <text x="810" y="574" font-family="'Courier New', monospace" font-size="22" letter-spacing="3" fill="#F3EFE4" fill-opacity="0.55">TOKENS / COLOUR</text>
+    <circle cx="854" cy="652" r="44" fill="#C9F24D"/>
+    <circle cx="964" cy="652" r="44" fill="#5A7CFF"/>
+    <circle cx="1074" cy="652" r="44" fill="#FF7A59"/>
+    <circle cx="1184" cy="652" r="44" fill="#F3EFE4"/>
+    <circle cx="1294" cy="652" r="44" fill="#171B23" stroke="#F3EFE4" stroke-opacity="0.3" stroke-width="2"/>
+    <text x="810" y="754" font-family="'Courier New', monospace" font-size="22" letter-spacing="2" fill="#C9F24D">SPACE 4 · 8 · 16 · 24 · 32 · 48</text>
+  </g>
+  <!-- small floating pieces -->
+  <g transform="rotate(-8 1330 808)" filter="url(#shadow)">
+    <rect x="1210" y="752" width="250" height="112" rx="26" fill="#FF7A59"/>
+    <circle cx="1264" cy="808" r="24" fill="#0B0D10"/>
+    <text x="1304" y="800" font-family="'Courier New', monospace" font-weight="700" font-size="21" fill="#0B0D10">CARD</text>
+    <text x="1304" y="830" font-family="'Courier New', monospace" font-size="18" fill="#0B0D10">radius 24</text>
+  </g>
+  <g transform="translate(70 790)">
+    <rect width="310" height="88" rx="44" fill="#5A7CFF"/>
+    <text x="36" y="55" font-family="'Courier New', monospace" font-weight="700" font-size="25" letter-spacing="2" fill="#FFFFFF">8PT GRID ✓</text>
+  </g>
+  <path d="M640 862l12 30 30 12-30 12-12 30-12-30-30-12 30-12z" fill="#0B0D10"/>
+  <rect width="1600" height="1000" filter="url(#grain)" opacity="0.8"/>
+</svg>

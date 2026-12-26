@@ -1,0 +1,188 @@
+/* ==========================================================================
+   Home — selected work section
+   ========================================================================== */
+
+.work {
+  overflow: hidden;
+  background: var(--ink);
+  color: var(--paper);
+}
+.work::before {
+  content: "";
+  position: absolute;
+  top: -18%;
+  right: -12%;
+  width: 64vw;
+  height: 64vw;
+  max-width: 920px;
+  max-height: 920px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(90, 124, 255, 0.17) 0%, transparent 64%);
+  pointer-events: none;
+}
+.work .container {
+  position: relative;
+  z-index: 1;
+}
+.work-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.95fr;
+  gap: 24px;
+}
+.work-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(180deg, #11151c 0%, #0c0f14 100%);
+  transition: transform 0.55s var(--ease-out), border-color 0.4s,
+    box-shadow 0.55s var(--ease-out);
+}
+.work-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(201, 242, 77, 0.4);
+  box-shadow: 0 44px 80px -44px rgba(0, 0, 0, 0.85);
+}
+.work-card--wide {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: stretch;
+}
+.work-visual {
+  container-type: inline-size;
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+  padding: clamp(16px, 2.2vw, 28px);
+}
+.work-card:not(.work-card--wide) .work-visual {
+  aspect-ratio: 1.46;
+}
+.work-card--wide .work-visual {
+  min-height: 430px;
+}
+.work-visual--northwind {
+  background: radial-gradient(120% 110% at 18% 8%, #f8ead9 0%, #ebd1b6 42%, #c67d56 100%);
+}
+.work-visual--ledgerly {
+  background: radial-gradient(100% 100% at 82% 18%, #2c3f93 0%, #16204b 48%, #090d1d 100%);
+}
+.work-visual--atlas {
+  background: radial-gradient(110% 110% at 24% 18%, #f0e7d7 0%, #dccbb1 52%, #bea888 100%);
+}
+
+.work-info {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 15px;
+  padding: clamp(22px, 2.6vw, 34px);
+}
+.work-card--wide .work-info {
+  justify-content: center;
+  padding: clamp(26px, 3.2vw, 46px);
+}
+.work-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px 16px;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: rgba(243, 240, 232, 0.48);
+}
+.work-meta strong {
+  font-weight: 700;
+  color: var(--paper);
+}
+.work-title {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: clamp(1.6rem, 2.35vw, 2.25rem);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+.work-info > p {
+  max-width: 52ch;
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.68;
+  color: rgba(243, 240, 232, 0.62);
+}
+.work-results {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: auto;
+  padding-top: 6px;
+}
+.work-results span {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 10px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.045);
+  font-size: 0.76rem;
+  line-height: 1.3;
+  color: rgba(243, 240, 232, 0.62);
+}
+.work-results strong {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.01em;
+  color: var(--lime);
+}
+.work-index {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 2px;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(243, 240, 232, 0.38);
+}
+.work-index::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+@media (max-width: 980px) {
+  .work-grid {
+    grid-template-columns: 1fr;
+  }
+  .work-card--wide {
+    grid-template-columns: 1fr;
+  }
+  .work-card--wide .work-visual {
+    min-height: 0;
+    aspect-ratio: 1.5;
+  }
+}
+
+@media (max-width: 560px) {
+  .work-card:not(.work-card--wide) .work-visual,
+  .work-card--wide .work-visual {
+    aspect-ratio: 1.15;
+    padding: 12px;
+  }
+  .work-results span {
+    padding: 8px 11px;
+    font-size: 0.72rem;
+  }
+}

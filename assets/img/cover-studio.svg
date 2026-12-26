@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="t7">
+  <title id="t7">Coral celebratory poster with a cream card reading forty websites shipped</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF8158"/>
+      <stop offset="0.6" stop-color="#FF6542"/>
+      <stop offset="1" stop-color="#E8452C"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#FCF9F0"/>
+      <stop offset="1" stop-color="#EFE7D5"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="36" stdDeviation="34" flood-color="#6E1606" flood-opacity="0.38"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0.06"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <!-- backdrop shapes -->
+  <circle cx="1300" cy="254" r="250" fill="#0B0D10"/>
+  <g transform="rotate(-14 270 350)">
+    <rect x="80" y="170" width="380" height="380" rx="70" fill="#C9F24D"/>
+  </g>
+  <circle cx="252" cy="812" r="132" fill="none" stroke="#FCF9F0" stroke-width="5" stroke-dasharray="5 20" stroke-linecap="round"/>
+  <path d="M1380 640c60-44 120-44 180 0" fill="none" stroke="#FCF9F0" stroke-width="8" stroke-linecap="round"/>
+  <!-- card -->
+  <g transform="rotate(-5 800 510)" filter="url(#shadow)">
+    <rect x="450" y="160" width="700" height="690" rx="44" fill="url(#card)"/>
+    <text x="510" y="244" font-family="'Courier New', monospace" font-weight="700" font-size="27" letter-spacing="6" fill="#0B0D10">BIZZARITY / STUDIO NOTES</text>
+    <line x1="510" y1="272" x2="1090" y2="272" stroke="#0B0D10" stroke-opacity="0.15" stroke-width="2"/>
+    <text x="498" y="640" font-family="Georgia, 'Times New Roman', serif" font-size="440" letter-spacing="-24" fill="#0B0D10">40</text>
+    <text x="834" y="520" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="82" fill="#2F4FE0">websites</text>
+    <text x="838" y="598" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="64" letter-spacing="-2" fill="#0B0D10">shipped.</text>
+    <rect x="836" y="642" width="236" height="66" rx="33" fill="#0B0D10"/>
+    <text x="870" y="684" font-family="'Courier New', monospace" font-weight="700" font-size="25" letter-spacing="3" fill="#C9F24D">SINCE 2021</text>
+    <text x="512" y="756" font-family="'Courier New', monospace" font-size="25" letter-spacing="3" fill="#6B665C">FOUR YEARS · FIVE LESSONS</text>
+    <path d="M1010 750l10 24 24 10-24 10-10 24-10-24-24-10 24-10z" fill="#FF6542"/>
+  </g>
+  <!-- confetti -->
+  <g fill="#FCF9F0">
+    <path d="M128 126l10 26 26 10-26 10-10 26-10-26-26-10 26-10z"/>
+    <rect x="1410" y="760" width="54" height="22" rx="11" transform="rotate(-32 1437 771)"/>
+    <circle cx="1208" cy="880" r="14"/>
+    <circle cx="360" cy="96" r="10"/>
+  </g>
+  <g fill="#C9F24D">
+    <path d="M1470 496l8 20 20 8-20 8-8 20-8-20-20-8 20-8z"/>
+    <rect x="88" y="636" width="34" height="94" rx="17" transform="rotate(24 105 683)"/>
+  </g>
+  <path d="M1160 130c20-34 54-36 70-22-16 6-28 18-30 38" fill="none" stroke="#C9F24D" stroke-width="7" stroke-linecap="round"/>
+  <rect width="1600" height="1000" filter="url(#grain)" opacity="0.8"/>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="t3">
+  <title id="t3">Editorial composition with a giant numeral eight, an orange circle and a cobalt browser mockup</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F6EFE2"/>
+      <stop offset="1" stop-color="#EAE0CE"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="28" stdDeviation="28" flood-color="#3B2B18" flood-opacity="0.22"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 0.05"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <!-- left numeral -->
+  <circle cx="400" cy="565" r="248" fill="#FF7A59"/>
+  <text x="138" y="820" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="860" letter-spacing="-50" fill="#0B0D10">8</text>
+  <text x="128" y="122" font-family="'Courier New', monospace" font-weight="700" font-size="28" letter-spacing="7" fill="#0B0D10">EIGHT SECONDS</text>
+  <text x="128" y="164" font-family="'Courier New', monospace" font-size="24" letter-spacing="5" fill="#65604F">TO MAKE THEM STAY</text>
+  <!-- browser mockup -->
+  <g transform="rotate(4 1150 520)" filter="url(#shadow)">
+    <rect x="850" y="150" width="650" height="720" rx="34" fill="#0B0D10"/>
+    <rect x="876" y="176" width="598" height="668" rx="22" fill="#F7F2E8"/>
+    <circle cx="918" cy="215" r="8" fill="#FF7A59"/><circle cx="944" cy="215" r="8" fill="#C9F24D"/><circle cx="970" cy="215" r="8" fill="#5A7CFF"/>
+    <rect x="1020" y="203" width="330" height="24" rx="12" fill="#0B0D10" fill-opacity="0.08"/>
+    <!-- mini nav -->
+    <text x="910" y="292" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="21" fill="#0B0D10">YOURCO.</text>
+    <rect x="1270" y="272" width="88" height="30" rx="15" fill="#0B0D10"/>
+    <rect x="1288" y="285" width="52" height="5" rx="2.5" fill="#C9F24D"/>
+    <!-- mini hero -->
+    <circle cx="1318" cy="478" r="118" fill="#C9F24D"/>
+    <circle cx="1318" cy="478" r="118" fill="none" stroke="#0B0D10" stroke-width="2"/>
+    <path d="M1318 396c34 28 34 136 0 164-34-28-34-136 0-164z" fill="#5A7CFF"/>
+    <path d="M1236 478h164" stroke="#0B0D10" stroke-width="2"/>
+    <text x="910" y="418" font-family="Georgia, 'Times New Roman', serif" font-size="86" letter-spacing="-3" fill="#0B0D10">This is</text>
+    <text x="910" y="492" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="86" letter-spacing="-3" fill="#2F4FE0">what we do.</text>
+    <rect x="912" y="530" width="300" height="14" rx="7" fill="#0B0D10" fill-opacity="0.16"/>
+    <rect x="912" y="558" width="230" height="14" rx="7" fill="#0B0D10" fill-opacity="0.12"/>
+    <rect x="912" y="600" width="196" height="58" rx="29" fill="#0B0D10"/>
+    <rect x="944" y="624" width="98" height="10" rx="5" fill="#F7F2E8"/>
+    <circle cx="1076" cy="629" r="16" fill="#C9F24D"/>
+    <!-- cards -->
+    <rect x="912" y="704" width="170" height="106" rx="18" fill="#5A7CFF"/>
+    <rect x="1100" y="704" width="170" height="106" rx="18" fill="#FF7A59"/>
+    <rect x="1288" y="704" width="154" height="106" rx="18" fill="#0B0D10"/>
+    <rect x="934" y="728" width="80" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.7"/>
+    <rect x="934" y="750" width="112" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.4"/>
+    <rect x="1122" y="728" width="80" height="10" rx="5" fill="#0B0D10" fill-opacity="0.6"/>
+    <rect x="1122" y="750" width="112" height="10" rx="5" fill="#0B0D10" fill-opacity="0.3"/>
+    <rect x="1310" y="728" width="80" height="10" rx="5" fill="#C9F24D"/>
+    <rect x="1310" y="750" width="92" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.3"/>
+  </g>
+  <!-- bottom strip -->
+  <rect x="0" y="902" width="1600" height="98" fill="#0B0D10"/>
+  <g font-family="'Courier New', monospace" font-size="23" letter-spacing="3" fill="#F3EFE4">
+    <text x="66" y="960">01 WHAT IS THIS?</text>
+    <text x="450" y="960">02 IS IT FOR ME?</text>
+    <text x="800" y="960">03 WHY BELIEVE YOU?</text>
+    <text x="1180" y="960">04 WHAT NEXT?</text>
+  </g>
+  <g fill="#C9F24D">
+    <circle cx="404" cy="951" r="6"/><circle cx="752" cy="951" r="6"/><circle cx="1140" cy="951" r="6"/>
+  </g>
+  <path d="M78 824h44M100 802v44" stroke="#0B0D10" stroke-width="6" stroke-linecap="round"/>
+  <rect width="1600" height="1000" filter="url(#grain)" opacity="0.8"/>
+</svg>

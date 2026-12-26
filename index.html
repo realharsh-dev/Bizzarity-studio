@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bizzarity — Web Development Studio &amp; Journal</title>
+  <meta name="description" content="Bizzarity is a senior web development studio designing and building fast, distinctive websites and digital products that mean business.">
+  <meta name="theme-color" content="#080A0D">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <meta property="og:title" content="Bizzarity — Websites that mean business">
+  <meta property="og:description" content="A senior web studio for ambitious teams. Strategy, design and development under one roof.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/hero-poster.jpg">
+  <link rel="preload" as="image" href="assets/img/hero-poster.jpg">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <link rel="stylesheet" href="assets/css/work.css">
+  <link rel="stylesheet" href="assets/css/mockups.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body id="top" class="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 20 20"><path d="M3.5 10h13M11.2 4.8 16.5 10l-5.3 5.2"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 20 20"><path d="M5.2 14.8 14.8 5.2M6.6 5.2h8.2v8.2"/></symbol>
+    <symbol id="i-asterisk" viewBox="0 0 24 24"><path d="M12 2.5v19M2.5 12h19M5.3 5.3l13.4 13.4M18.7 5.3 5.3 18.7"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 20 20"><path d="M7.2 4.8v10.4M12.8 4.8v10.4"/></symbol>
+    <symbol id="i-play" viewBox="0 0 20 20"><path d="M7 4.5 15 10l-8 5.5z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 20 20"><path d="M4 16l1-4L14.5 2.5l3 3L8 15l-4 1zM12.5 4.5l3 3M5 12l3 3"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 20 20"><path d="M11 2.5 4.5 11H9l-1 6.5L15.5 9H11l0-6.5z"/></symbol>
+    <symbol id="i-loop" viewBox="0 0 20 20"><path d="M15.8 7.2A6.3 6.3 0 0 0 4.2 6M4.2 12.8A6.3 6.3 0 0 0 15.8 14M4.2 3.8V7h3.2M15.8 16.2V13h-3.2"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><path d="M9.6 5.5C6.2 6.9 4 9.9 4 13.5c0 2.8 1.7 4.7 4.1 4.7 2.1 0 3.6-1.5 3.6-3.6 0-2-1.4-3.4-3.2-3.4-.4 0-.8 0-1.1.2.4-1.6 1.6-2.9 3.2-3.7l-1-2.2zm10 0c-3.4 1.4-5.6 4.4-5.6 8 0 2.8 1.7 4.7 4.1 4.7 2.1 0 3.6-1.5 3.6-3.6 0-2-1.4-3.4-3.2-3.4-.4 0-.8 0-1.1.2.4-1.6 1.6-2.9 3.2-3.7l-1-2.2z"/></symbol>
+  </svg>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Bizzarity — home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3.2v17.6M3.2 12h17.6M5.8 5.8l12.4 12.4M18.2 5.8 5.8 18.2"/></svg>
+        </span>
+        <span class="brand-name">Bizzarity</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a href="blog.html">Journal</a>
+        <a href="#about">Studio</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-lime btn-sm header-cta" href="#contact">Start a project <svg class="icon icon--arrow"><use href="#i-arrow"/></svg></a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" data-mobile-menu aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile">
+      <a href="#services"><span class="m-index">01</span> Services</a>
+      <a href="#work"><span class="m-index">02</span> Work</a>
+      <a href="#process"><span class="m-index">03</span> Process</a>
+      <a href="blog.html"><span class="m-index">04</span> Journal</a>
+      <a href="#about"><span class="m-index">05</span> Studio</a>
+    </nav>
+    <div class="mobile-menu-foot">
+      <a href="mailto:hello@bizzarity.studio">hello@bizzarity.studio</a>
+      <a class="btn btn-lime" href="#contact">Start a project <svg class="icon icon--arrow"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <video class="hero-video" data-hero-video autoplay muted loop playsinline preload="metadata" poster="assets/img/hero-poster.jpg" tabindex="-1">
+          <source src="assets/video/hero-bg.mp4" type="video/mp4">
+        </video>
+        <div class="hero-shade"></div>
+        <div class="hero-grain"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="hero-eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Independent web studio
+            <span class="slash">/</span>
+            Booking Q1 2027
+          </p>
+          <h1 class="hero-title" id="hero-title">
+            <span class="hero-line"><span>Websites that</span></span>
+            <span class="hero-line hero-line--em"><span>mean <em>business.</em></span></span>
+          </h1>
+          <p class="hero-lead">Bizzarity is a senior web studio for ambitious teams. We design, build and look after fast, distinctive websites that turn attention into revenue.</p>
+          <div class="hero-actions">
+            <a class="btn btn-lime btn-lg" href="#contact">Start a project <svg class="icon icon--arrow"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-ghost btn-lg" href="blog.html">Read the journal <svg class="icon icon--up"><use href="#i-arrow-up"/></svg></a>
+          </div>
+        </div>
+
+        <a class="hero-badge" href="#work" aria-label="See our selected work">
+          <svg class="badge-ring" viewBox="0 0 200 200" aria-hidden="true">
+            <defs><path id="badge-circle" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
+            <text><textPath href="#badge-circle" startOffset="0">STRATEGY · DESIGN · DEVELOPMENT · CARE · LAUNCH · </textPath></text>
+          </svg>
+          <span class="badge-core" aria-hidden="true"><svg class="icon"><use href="#i-asterisk"/></svg></span>
+        </a>
+
+        <div class="hero-foot">
+          <div class="hero-trust">
+            <div class="avatar-stack" aria-hidden="true">
+              <span>AM</span><span>SR</span><span>DO</span><span>PN</span>
+            </div>
+            <p><strong>40+ launches</strong><span>for ambitious teams in 9 countries</span></p>
+          </div>
+          <div class="hero-controls">
+            <button class="motion-toggle" type="button" data-video-toggle>
+              <svg class="icon" aria-hidden="true"><use href="#i-pause" data-video-icon/></svg>
+              <span data-video-label>Pause motion</span>
+            </button>
+            <a class="scroll-cue" href="#about" aria-label="Scroll to explore">
+              <span>Scroll to explore</span>
+              <span class="scroll-line" aria-hidden="true"></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TICKER ============ -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span>Web design</span><svg class="icon"><use href="#i-asterisk"/></svg>
+          <span>Development</span><svg class="icon"><use href="#i-asterisk"/></svg>
+          <span>E-commerce</span><svg class="icon"><use href="#i-asterisk"/></svg>
+          <span>Web apps</span><svg class="icon"><use href="#i-asterisk"/></svg>
+          <span>Brand systems</span><svg class="icon"><use href="#i-asterisk"/></svg>
+          <span>SEO &amp; performance</span><svg class="icon"><use href="#i-asterisk"/></svg>
+        </div>
+        <div class="ticker-group">
+          <span>Web design</span><svg class="icon"><use href="#i-asterisk"/></svg>
+          <span>Development</span><svg class="icon"><use href="#i-asterisk"/></svg>
+          <span>E-commerce</span><svg class="icon"><use href="#i-asterisk"/></svg>
+          <span>Web apps</span><svg class="icon"><use href="#i-asterisk"/></svg>
+          <span>Brand systems</span><svg class="icon"><use href="#i-asterisk"/></svg>
+          <span>SEO &amp; performance</span><svg class="icon"><use href="#i-asterisk"/></svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ INTRO / STUDIO ============ -->
+    <section class="section intro" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker"><span class="kicker-index">01</span> The studio</p>
+          <p class="section-note">Independent since 2021<br>Remote-first · Working worldwide</p>
+        </div>
+
+        <div class="intro-grid">
+          <h2 class="display intro-title reveal">Your website should be your <em>hardest-working</em> team member.</h2>
+          <div class="intro-copy reveal" style="--delay:.12s">
+            <p class="body-lg">Bizzarity is a small, senior web studio for teams who have outgrown their website. We bring strategy, editorial design and clean engineering under one roof — then stick around to make sure it works.</p>
+            <p>No layers of account managers. No hand-offs to juniors. Just the people you meet on the first call, building the thing they promised.</p>
+            <a class="text-link" href="#process">See how we work <svg class="icon"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+
+        <div class="stats reveal">
+          <div class="stat">
+            <span class="stat-num" data-count="40" data-suffix="+">40+</span>
+            <span class="stat-label">Projects shipped</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count="9" data-suffix="">9</span>
+            <span class="stat-label">Countries reached</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count="98" data-suffix="">98</span>
+            <span class="stat-label">Avg. PageSpeed score</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count="4.9" data-decimals="1" data-suffix="/5">4.9/5</span>
+            <span class="stat-label">Average client rating</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker"><span class="kicker-index">02</span> What we do</p>
+          <p class="section-note">Strategy → Design → Build → Grow</p>
+        </div>
+
+        <div class="split-head">
+          <h2 class="display reveal">Everything your next site needs. <em>Nothing it doesn't.</em></h2>
+          <p class="section-lead reveal">From the first wireframe to the hundredth release, one team owns the outcome — so nothing gets lost in the hand-off.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card service-card--wide reveal">
+            <div class="service-top">
+              <span class="service-no">01 / 05</span>
+              <span class="service-tag">Most requested</span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Web design &amp; development</h3>
+              <p>Custom marketing sites, e-commerce and campaign pages that look unmistakably yours — and load before anyone has time to bounce.</p>
+              <ul class="service-list">
+                <li>Marketing sites</li><li>E-commerce</li><li>Landing pages</li>
+              </ul>
+              <a class="service-link" href="#contact">Start a website <svg class="icon"><use href="#i-arrow"/></svg></a>
+            </div>
+            <div class="service-art service-art--browser" aria-hidden="true">
+              <div class="mini-browser">
+                <div class="mini-browser-bar"><i></i><i></i><i></i></div>
+                <div class="mini-browser-body">
+                  <span class="mb-pill"></span>
+                  <div class="mb-title">Built to<br><em>perform.</em></div>
+                  <div class="mb-lines"><i></i><i></i></div>
+                  <div class="mb-cta"></div>
+                  <div class="mb-orb"></div>
+                  <span class="mb-chip mb-chip--one">+64%</span>
+                  <span class="mb-chip mb-chip--two">0.8s LCP</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card service-card--lime reveal" style="--delay:.08s">
+            <div class="service-top">
+              <span class="service-no">02 / 05</span>
+              <span class="service-tag" style="border-color:rgba(8,10,13,.24);color:rgba(8,10,13,.66)">Built to scale</span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Web apps &amp; portals</h3>
+              <p>Dashboards, booking flows and customer portals that make complex work feel effortless — for your team and your customers.</p>
+              <ul class="service-list">
+                <li>Product UI</li><li>Integrations</li><li>Dashboards</li>
+              </ul>
+              <a class="service-link" href="#contact">Discuss an app <svg class="icon"><use href="#i-arrow"/></svg></a>
+            </div>
+            <div class="service-art service-art--app" aria-hidden="true">
+              <div class="mini-app">
+                <div class="mini-side"><i></i><i></i><i></i><i></i></div>
+                <div class="mini-main">
+                  <div class="mini-row">
+                    <span class="mini-widget"><b>1,284</b><small>Active users</small></span>
+                    <span class="mini-widget mini-widget--ink"><b>98.2%</b><small>Uptime</small></span>
+                  </div>
+                  <div class="mini-chart">
+                    <svg viewBox="0 0 240 90" preserveAspectRatio="none">
+                      <defs>
+                        <linearGradient id="miniArea" x1="0" y1="0" x2="0" y2="1">
+                          <stop offset="0" stop-color="#C9F24D" stop-opacity=".42"/>
+                          <stop offset="1" stop-color="#C9F24D" stop-opacity="0"/>
+                        </linearGradient>
+                      </defs>
+                      <path d="M0 74 C 28 70 42 48 68 54 S 104 72 132 46 S 180 28 204 22 S 228 12 240 18 V90 H0Z" fill="url(#miniArea)"/>
+                      <path d="M0 74 C 28 70 42 48 68 54 S 104 72 132 46 S 180 28 204 22 S 228 12 240 18" fill="none" stroke="#C9F24D" stroke-width="3.5" stroke-linecap="round"/>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card service-card--light reveal">
+            <div class="service-top">
+              <span class="service-no">03 / 05</span>
+              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-pen"/></svg></span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Brand &amp; interface design</h3>
+              <p>Identity systems, art direction and UI kits that make every touchpoint feel like you — on any screen.</p>
+              <ul class="service-list">
+                <li>Visual identity</li><li>UX &amp; UI</li><li>Design systems</li>
+              </ul>
+              <a class="service-link" href="#contact">Shape your brand <svg class="icon"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <article class="service-card service-card--light reveal" style="--delay:.08s">
+            <div class="service-top">
+              <span class="service-no">04 / 05</span>
+              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-bolt"/></svg></span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">SEO &amp; performance</h3>
+              <p>Technical SEO, Core Web Vitals and analytics set up properly from day one — so the right people find you, and stay.</p>
+              <ul class="service-list">
+                <li>Technical SEO</li><li>Core Web Vitals</li><li>Analytics</li>
+              </ul>
+              <a class="service-link" href="#contact">Get found faster <svg class="icon"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <article class="service-card service-card--light reveal" style="--delay:.16s">
+            <div class="service-top">
+              <span class="service-no">05 / 05</span>
+              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-loop"/></svg></span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Care &amp; growth plans</h3>
+              <p>Launch is the starting line. Keep your site fast, secure and improving with a monthly partner on call.</p>
+              <ul class="service-list">
+                <li>Maintenance</li><li>CRO experiments</li><li>Content updates</li>
+              </ul>
+              <a class="service-link" href="#contact">Keep it growing <svg class="icon"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section class="section work" id="work">
+      <div class="container">
+        <div class="section-head section-head--dark reveal">
+          <p class="kicker kicker--light"><span class="kicker-index">03</span> Selected work</p>
+          <p class="section-note">Recent launches · 2025–2026</p>
+        </div>
+
+        <div class="split-head">
+          <h2 class="display display--light reveal">Work that pulls its <em>weight.</em></h2>
+          <div class="reveal" style="--delay:.1s">
+            <p class="section-lead section-lead--light">Every project starts with a business problem, not a mood board. Here is what happens when strategy and craft show up together.</p>
+            <a class="btn btn-outline-light" style="margin-top:22px" href="#contact">Start your project <svg class="icon icon--arrow"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+
+        <div class="work-grid">
+          <!-- Northwind Coffee -->
+          <article class="work-card reveal">
+            <div class="work-visual work-visual--northwind">
+              <div class="mock" aria-hidden="true">
+                <div class="mock-chrome">
+                  <span class="mock-dots"><i></i><i></i><i></i></span>
+                  <span class="mock-url">northwind.coffee</span>
+                </div>
+                <div class="nw">
+                  <div class="nw-nav">
+                    <span class="nw-brand"><svg class="icon"><use href="#i-asterisk"/></svg>NORTHWIND</span>
+                    <span class="nw-links"><span>Shop</span><span>Journal</span><span>Our story</span></span>
+                    <span class="nw-bag">Bag <b>2</b></span>
+                  </div>
+                  <div class="nw-hero">
+                    <div class="nw-copy">
+                      <span class="nw-kicker">SMALL-BATCH · ROASTED WEEKLY</span>
+                      <div class="nw-heading">Slow mornings,<br><em>bold roasts.</em></div>
+                      <p>Single-origin coffee, roasted with care in Portland and shipped the day it rests.</p>
+                      <span class="nw-btn">Shop the roast <i>→</i></span>
+                    </div>
+                    <div class="nw-scene">
+                      <div class="nw-sun"></div>
+                      <div class="nw-hill"></div>
+                      <div class="nw-pack">
+                        <div class="nw-pack-top"></div>
+                        <div class="nw-bag-label"><span>NW</span><small>NO. 04</small><b>Ethiopia</b></div>
+                      </div>
+                      <div class="nw-stamp"><span>ROASTED</span><b>FRI</b><span>PORTLAND</span></div>
+                      <div class="nw-bean nw-bean--1"></div>
+                      <div class="nw-bean nw-bean--2"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="work-info">
+              <div class="work-meta">
+                <strong>Northwind Coffee</strong>
+                <span>E-commerce · Brand · Shopify</span>
+              </div>
+              <h3 class="work-title">A slower morning. A faster storefront.</h3>
+              <p>A full rebrand and storefront rebuild for a Portland roaster. Editorial storytelling up front, a checkout that gets out of the way, and a subscription flow that finally feels like the brand.</p>
+              <div class="work-results">
+                <span><strong>+64%</strong> online revenue</span>
+                <span><strong>0.8s</strong> mobile LCP</span>
+              </div>
+              <span class="work-index">Case 01 — E-commerce</span>
+            </div>
+          </article>
+
+          <!-- Ledgerly -->
+          <article class="work-card reveal" style="--delay:.1s">
+            <div class="work-visual work-visual--ledgerly">
+              <div class="mock" aria-hidden="true">
+                <div class="mock-chrome mock-chrome--dark">
+                  <span class="mock-dots"><i></i><i></i><i></i></span>
+                  <span class="mock-url">app.ledgerly.com/overview</span>
+                </div>
+                <div class="lg">
+                  <aside class="lg-side">
+                    <div class="lg-logo"><span class="lg-logo-mark"></span> ledgerly</div>
+                    <div class="lg-nav">
+                      <span class="is-active"><i></i>Overview</span>
+                      <span><i></i>Payments</span>
+                      <span><i></i>Invoices</span>
+                      <span><i></i>Customers</span>
+                      <span><i></i>Reports</span>
+                    </div>
+                    <div class="lg-side-card">
+                      <small>Monthly goal</small>
+                      <b>78%</b>
+                      <span class="lg-progress"><i></i></span>
+                    </div>
+                  </aside>
+                  <div class="lg-main">
+                    <div class="lg-top">
+                      <div><small>OVERVIEW</small><b>Good morning, Maya</b></div>
+                      <div class="lg-top-actions"><span class="lg-search"></span><span class="lg-avatar">MC</span></div>
+                    </div>
+                    <div class="lg-cards">
+                      <div class="lg-card lg-card--hi"><small>Total balance</small><b>$284,120</b><span>↗ 12.4%</span></div>
+                      <div class="lg-card"><small>Incoming</small><b>$48,900</b><span>↗ 8.1%</span></div>
+                      <div class="lg-card"><small>Outgoing</small><b>$21,340</b><span class="down">↘ 2.3%</span></div>
+                    </div>
+                    <div class="lg-panel">
+                      <div class="lg-panel-head"><b>Cash flow</b><span>Last 6 months</span></div>
+                      <svg viewBox="0 0 520 150" preserveAspectRatio="none">
+                        <defs>
+                          <linearGradient id="lgArea" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0" stop-color="#C9F24D" stop-opacity=".32"/>
+                            <stop offset="1" stop-color="#C9F24D" stop-opacity="0"/>
+                          </linearGradient>
+                        </defs>
+                        <g stroke="#ffffff" stroke-opacity=".08" stroke-width="1">
+                          <path d="M0 30h520M0 70h520M0 110h520M0 148h520"/>
+                        </g>
+                        <path d="M0 120 C 38 112 54 92 86 98 S 136 126 172 98 S 224 70 258 82 S 306 104 344 72 S 398 36 434 48 S 488 36 520 18 V150 H0Z" fill="url(#lgArea)"/>
+                        <path d="M0 120 C 38 112 54 92 86 98 S 136 126 172 98 S 224 70 258 82 S 306 104 344 72 S 398 36 434 48 S 488 36 520 18" fill="none" stroke="#C9F24D" stroke-width="4" stroke-linecap="round"/>
+                        <path d="M0 132 C 40 126 66 118 98 118 S 150 128 190 112 S 248 96 286 100 S 346 108 388 86 S 452 70 520 46" fill="none" stroke="#5A7CFF" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 8"/>
+                      </svg>
+                    </div>
+                    <div class="lg-table">
+                      <div class="lg-row lg-row--head"><span>Recent activity</span><span>Client</span><span>Status</span><span class="amount">Amount</span></div>
+                      <div class="lg-row"><span><b>Invoice #2041</b></span><span>Northwind</span><span class="lg-status">Paid</span><span class="amount">+$12,400</span></div>
+                      <div class="lg-row"><span><b>Invoice #2038</b></span><span>Atlas &amp; Co.</span><span class="lg-status lg-status--wait">Pending</span><span class="amount">+$8,750</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="work-info">
+              <div class="work-meta">
+                <strong>Ledgerly</strong>
+                <span>Fintech · Web app · Brand</span>
+              </div>
+              <h3 class="work-title">Making cash flow feel refreshingly simple.</h3>
+              <p>A new marketing site and product interface for a B2B fintech. We turned a dense dashboard into something finance teams actually enjoy opening on a Monday.</p>
+              <div class="work-results">
+                <span><strong>+38%</strong> demo requests</span>
+                <span><strong>4.9/5</strong> clarity score</span>
+              </div>
+              <span class="work-index">Case 02 — Product</span>
+            </div>
+          </article>
+
+          <!-- Atlas & Co. -->
+          <article class="work-card work-card--wide reveal">
+            <div class="work-visual work-visual--atlas">
+              <div class="mock" aria-hidden="true">
+                <div class="mock-chrome">
+                  <span class="mock-dots"><i></i><i></i><i></i></span>
+                  <span class="mock-url">atlasandco.studio</span>
+                </div>
+                <div class="at">
+                  <div class="at-nav">
+                    <span class="at-brand">ATLAS <i>&amp;</i> CO.</span>
+                    <span class="at-links"><span>Projects</span><span>Studio</span><span>Journal</span></span>
+                    <span class="at-contact">Enquire</span>
+                  </div>
+                  <div class="at-hero">
+                    <div class="at-copy">
+                      <span class="at-kicker">ARCHITECTURE &amp; INTERIORS — OSLO</span>
+                      <div class="at-heading">Spaces with<br><em>quiet intent.</em></div>
+                      <div class="at-foot">
+                        <span class="at-btn">Selected work <i>↗</i></span>
+                        <small>Est. 2012<br>Oslo &amp; Copenhagen</small>
+                      </div>
+                    </div>
+                    <div class="at-art">
+                      <div class="at-sky"></div>
+                      <div class="at-orb"></div>
+                      <div class="at-floor"></div>
+                      <div class="at-arch at-arch--back"></div>
+                      <div class="at-arch at-arch--front"><i></i></div>
+                      <div class="at-caption"><span>01</span> Villa Kestrel — Bygdøy</div>
+                    </div>
+                  </div>
+                  <div class="at-strip">
+                    <span>Housing</span><span>Cultural</span><span>Interiors</span><span>Hospitality</span><span>Oslo, NO — 59.91° N</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="work-info">
+              <div class="work-meta">
+                <strong>Atlas &amp; Co.</strong>
+                <span>Architecture · Editorial · CMS</span>
+              </div>
+              <h3 class="work-title">A portfolio as considered as the buildings.</h3>
+              <p>We built an editorial home for an Oslo architecture practice: large-format project stories, a flexible case-study system and a studio journal the team updates in minutes.</p>
+              <div class="work-results">
+                <span><strong>3×</strong> inbound enquiries</span>
+                <span><strong>99</strong> Lighthouse score</span>
+              </div>
+              <span class="work-index">Case 03 — Editorial</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section process" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker"><span class="kicker-index">04</span> How we work</p>
+          <p class="section-note">Clear scope · Weekly demos · No surprises</p>
+        </div>
+
+        <div class="process-layout">
+          <div class="process-intro reveal">
+            <h2 class="display">A calm process. <em>Serious outcomes.</em></h2>
+            <p>Great websites are not conjured in a flurry of last-minute revisions. They are the result of a focused, transparent process with the right decisions made early.</p>
+            <div class="process-points">
+              <span><svg class="icon"><use href="#i-check"/></svg> Senior people, start to finish</span>
+              <span><svg class="icon"><use href="#i-check"/></svg> Weekly demos, never a black box</span>
+              <span><svg class="icon"><use href="#i-check"/></svg> Fixed scope with clear milestones</span>
+            </div>
+            <a class="btn btn-dark" href="#contact">Book a discovery call <svg class="icon icon--arrow"><use href="#i-arrow"/></svg></a>
+          </div>
+
+          <ol class="process-steps">
+            <li class="process-step reveal">
+              <span class="step-no">01</span>
+              <div>
+                <div class="step-head"><h3>Discover</h3><span class="step-time">Week 1</span></div>
+                <p>We get under the skin of your business: goals, customers, competitors and what success actually looks like. You leave with a clear brief, sitemap and scope.</p>
+              </div>
+            </li>
+            <li class="process-step reveal" style="--delay:.06s">
+              <span class="step-no">02</span>
+              <div>
+                <div class="step-head"><h3>Design</h3><span class="step-time">Weeks 2–4</span></div>
+                <p>Messaging and visual direction move together. You see real layouts early — not mood boards that never survive contact with a browser.</p>
+              </div>
+            </li>
+            <li class="process-step reveal" style="--delay:.12s">
+              <span class="step-no">03</span>
+              <div>
+                <div class="step-head"><h3>Build</h3><span class="step-time">Weeks 4–8</span></div>
+                <p>Clean, fast front-end code, an editor-friendly CMS and the integrations your team actually uses. Weekly demos keep everything visible and on track.</p>
+              </div>
+            </li>
+            <li class="process-step reveal" style="--delay:.18s">
+              <span class="step-no">04</span>
+              <div>
+                <div class="step-head"><h3>Launch &amp; grow</h3><span class="step-time">Ongoing</span></div>
+                <p>We handle migration, redirects, testing and analytics — then keep improving after real visitors arrive. Launch is the starting line, not the finish.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIAL ============ -->
+    <section class="quote-band" aria-label="Client testimonial">
+      <div class="container quote-grid">
+        <div class="quote-main reveal">
+          <span class="quote-mark" aria-hidden="true"><svg class="icon"><use href="#i-quote"/></svg></span>
+          <p class="kicker" style="margin-bottom:20px"><span class="kicker-index" style="color:var(--ink)">Client words</span> Ledgerly</p>
+          <blockquote>
+            <p>“Bizzarity didn't just redesign our website — they clarified our entire story. Two months after launch, demo requests were up 38% and our sales team finally had something they were proud to send.”</p>
+          </blockquote>
+          <div class="quote-author">
+            <span class="author-avatar" aria-hidden="true">MC</span>
+            <div>
+              <strong>Maya Chen</strong>
+              <span>VP Marketing, Ledgerly</span>
+            </div>
+          </div>
+        </div>
+        <div class="quote-results reveal" style="--delay:.1s">
+          <div class="quote-stat">
+            <span class="quote-num">+38%</span>
+            <span>Demo requests in 60 days</span>
+          </div>
+          <div class="quote-stat">
+            <span class="quote-num">4.9<span>/5</span></span>
+            <span>Onboarding clarity score</span>
+          </div>
+          <div class="quote-brand">ledgerly</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ JOURNAL PREVIEW ============ -->
+    <section class="section journal-preview" id="journal">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker"><span class="kicker-index">05</span> The journal</p>
+          <p class="section-note">Ideas, notes &amp; opinions from the studio</p>
+        </div>
+        <div class="split-head">
+          <h2 class="display reveal">Fresh thinking from <em>the studio.</em></h2>
+          <a class="btn btn-outline-dark reveal" href="blog.html">Explore all articles <svg class="icon icon--arrow"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="home-journal" data-home-journal>
+          <!-- Rendered by main.js from data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="contact-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head section-head--dark reveal">
+          <p class="kicker kicker--light"><span class="kicker-index">06</span> Start a project</p>
+          <p class="section-note">Currently booking Q1 2027</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-copy reveal">
+            <h2 class="display display--light">Have a project in mind? <em>Let's make it real.</em></h2>
+            <p class="contact-lead">Tell us what you are building, what is getting in the way and when you would like to launch. We will reply within one business day with honest next steps — even if the answer is "not us".</p>
+            <div class="contact-details">
+              <a class="contact-email" href="mailto:hello@bizzarity.studio">hello@bizzarity.studio <svg class="icon"><use href="#i-arrow-up"/></svg></a>
+              <p><span class="status-dot" aria-hidden="true"></span> Two project slots open for next quarter</p>
+            </div>
+            <ul class="contact-promises">
+              <li><svg class="icon"><use href="#i-check"/></svg> A reply within one business day</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> A senior team on every call</li>
+              <li><svg class="icon"><use href="#i-check"/></svg> Straight answers, no hard sell</li>
+            </ul>
+          </div>
+
+          <div class="contact-form-wrap reveal" style="--delay:.1s">
+            <form class="contact-form" data-contact-form novalidate>
+              <div class="form-head">
+                <span>Project enquiry</span>
+                <span class="form-step">01 / 01</span>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="name">Your name <span>*</span></label>
+                  <input id="name" name="name" type="text" autocomplete="name" placeholder="Alex Morgan" required aria-describedby="name-error">
+                  <small class="field-error" id="name-error"></small>
+                </div>
+                <div class="field">
+                  <label for="email">Work email <span>*</span></label>
+                  <input id="email" name="email" type="email" autocomplete="email" placeholder="alex@company.com" required aria-describedby="email-error">
+                  <small class="field-error" id="email-error"></small>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="company">Company</label>
+                  <input id="company" name="company" type="text" autocomplete="organization" placeholder="Acme Inc.">
+                </div>
+                <div class="field">
+                  <label for="budget">Budget range</label>
+                  <select id="budget" name="budget">
+                    <option value="">Select a range</option>
+                    <option>Under $5k</option>
+                    <option>$5k – $10k</option>
+                    <option>$10k – $25k</option>
+                    <option>$25k – $50k</option>
+                    <option>$50k+</option>
+                    <option>Not sure yet</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label for="service">What can we help with?</label>
+                <select id="service" name="service">
+                  <option>A new website</option>
+                  <option>A redesign or replatform</option>
+                  <option>A web app or portal</option>
+                  <option>SEO &amp; performance</option>
+                  <option>Ongoing care &amp; growth</option>
+                  <option>Something else</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="message">Tell us about the project <span>*</span></label>
+                <textarea id="message" name="message" rows="4" placeholder="What are you building, who is it for, and when would you like to launch?" required aria-describedby="message-error"></textarea>
+                <small class="field-error" id="message-error"></small>
+              </div>
+              <button class="btn btn-lime btn-lg btn-full" type="submit">Send project brief <svg class="icon icon--arrow"><use href="#i-arrow"/></svg></button>
+              <p class="form-note">This opens your email app with everything filled in. Prefer to write directly? <a href="mailto:hello@bizzarity.studio">hello@bizzarity.studio</a></p>
+              <div class="form-status" data-form-status role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="Bizzarity — back to top">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3.2v17.6M3.2 12h17.6M5.8 5.8l12.4 12.4M18.2 5.8 5.8 18.2"/></svg>
+            </span>
+            <span class="brand-name">Bizzarity</span>
+          </a>
+          <p>A senior web studio designing and building websites, products and brands that mean business.</p>
+          <form class="footer-news" data-newsletter-form novalidate>
+            <label for="footer-email">The Studio Letter — one useful email a month</label>
+            <div class="news-input">
+              <input id="footer-email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required aria-label="Email address">
+              <button type="submit" aria-label="Subscribe to The Studio Letter"><svg class="icon"><use href="#i-arrow"/></svg></button>
+            </div>
+            <span class="newsletter-status" data-newsletter-status aria-live="polite"></span>
+          </form>
+        </div>
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <a href="#services">Services</a>
+          <a href="#work">Selected work</a>
+          <a href="#process">Our process</a>
+          <a href="blog.html">The journal</a>
+          <a href="#about">About the studio</a>
+        </div>
+        <div class="footer-col">
+          <h3>Services</h3>
+          <a href="#services">Web design &amp; development</a>
+          <a href="#services">Web apps &amp; portals</a>
+          <a href="#services">Brand &amp; interface design</a>
+          <a href="#services">SEO &amp; performance</a>
+          <a href="#services">Care &amp; growth plans</a>
+        </div>
+        <div class="footer-col">
+          <h3>Say hello</h3>
+          <a href="mailto:hello@bizzarity.studio">hello@bizzarity.studio</a>
+          <p>Remote-first<br>Working worldwide</p>
+          <div class="footer-socials">
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://dribbble.com" target="_blank" rel="noopener">Dribbble</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Bizzarity Studio. All rights reserved.</span>
+        <span>Made with care, coffee &amp; clean code.</span>
+        <a class="to-top" href="#top">Back to top <svg class="icon"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
